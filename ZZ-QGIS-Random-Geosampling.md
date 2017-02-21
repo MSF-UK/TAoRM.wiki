@@ -15,6 +15,8 @@
 ## Methods
 
 
+[[my internal link|internal-ref]]
+
 1	Open the layers you want to work with
 1.1	Open a vector layer in QGIS: a Google Earth file (kml) or a shapefile (shp)
 1.2	Open a csv file in QGIS

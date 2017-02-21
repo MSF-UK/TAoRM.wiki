@@ -12,7 +12,17 @@
 ##	Open the layers you want to work with
 
 Open QGIS Desktop  
-![QGIS Desktop shortcut](https://github.com/MSF-UK/TAoRM/blob/master/QGIS%20Random%20Geosampling_files/image001.png)
+![printscreen](https://github.com/MSF-UK/TAoRM/blob/master/QGIS%20Random%20Geosampling_files/image001.png)
+
+Open the file (kml or shp):
+-	From the “Manage Layers Toolbar” (printscreen on the left);  
+
+![printscreen](https://github.com/MSF-UK/TAoRM/blob/master/QGIS%20Random%20Geosampling_files/image002.png)
+
+-	From the “Menu Toolbar” (printscreen on the right).  
+
+![printscreen](https://github.com/MSF-UK/TAoRM/blob/master/QGIS%20Random%20Geosampling_files/image003.png)
+
 
 ###	Open a vector layer in QGIS: a Google Earth file (kml) or a shapefile (shp)
 

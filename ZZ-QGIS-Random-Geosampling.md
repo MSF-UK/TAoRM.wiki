@@ -11,6 +11,8 @@
 
 ##	Open the layers you want to work with
 
+###	Open a vector layer in QGIS: a Google Earth file (kml) or a shapefile (shp)
+
 #####Open QGIS Desktop  
 ![printscreen](https://github.com/MSF-UK/TAoRM/blob/master/QGIS%20Random%20Geosampling_files/image001.png)
 
@@ -24,7 +26,7 @@
 ![printscreen](https://github.com/MSF-UK/TAoRM/blob/master/QGIS%20Random%20Geosampling_files/image003.png)
 
 
-###	Open a vector layer in QGIS: a Google Earth file (kml) or a shapefile (shp)
+
 
 
 ###	Open a csv file in QGIS

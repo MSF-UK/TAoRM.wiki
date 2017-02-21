@@ -10,7 +10,7 @@
 # Methods
 
 
-[[my internal link|internal-ref]]
+[[my internal link|##]]
 
 ##	Open the layers you want to work with
 ###	Open a vector layer in QGIS: a Google Earth file (kml) or a shapefile (shp)

@@ -14,7 +14,7 @@
 #####Open QGIS Desktop  
 ![printscreen](https://github.com/MSF-UK/TAoRM/blob/master/QGIS%20Random%20Geosampling_files/image001.png)
 
-Open the file (kml or shp):
+#####Open the file (kml or shp):
 -	From the “Manage Layers Toolbar” (printscreen on the left);  
 
 ![printscreen](https://github.com/MSF-UK/TAoRM/blob/master/QGIS%20Random%20Geosampling_files/image002.png)
